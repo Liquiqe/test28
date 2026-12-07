@@ -40,6 +40,8 @@ appmetrica = "8.6.0" # Актуальный релиз AppMetrica SDK (с фик
 coroutines = "1.10.2" # Актуальный стабильный релиз Coroutines
 mockk = "1.13.17"
 truth = "1.4.4"
+appcompat = "1.6.1"
+material = "1.10.0"
 
 [libraries]
 # --- ВАШИ БАЗОВЫЕ БИБЛИОТЕКИ ---
@@ -109,6 +111,8 @@ okhttp-mockwebserver = { group = "com.squareup.okhttp3", name = "mockwebserver",
 kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutines" }
 mockk = { group = "io.mockk", name = "mockk", version.ref = "mockk" }
 truth = { group = "com.google.truth", name = "truth", version.ref = "truth" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 
 [plugins]
 # --- ВАШИ БАЗОВЫЕ ПЛАГИНЫ ---
