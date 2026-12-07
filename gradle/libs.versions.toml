@@ -1,0 +1,121 @@
+[versions]
+# --- ВАШИ БАЗОВЫЕ ВЕРСИИ (ОСТАВЛЕНЫ БЕЗ ИЗМЕНЕНИЙ) ---
+agp = "9.5.3"
+coreKtx = "1.19.1"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+lifecycleRuntimeKtx = "2.11.1"
+activityCompose = "1.13.0"
+kotlin = "2.4.10"
+composeBom = "2026.02.01"
+
+# --- ПЕРЕПРОВЕРЕННЫЕ АКТУАЛЬНЫЕ ВЕРСИИ ---
+ksp = "2.2.10-2.0.2" # Официальный релиз KSP для Kotlin 2.2.10
+navigationCompose = "2.10.2" # Стабильный релиз Jetpack Navigation
+datastore = "1.3.0" # Стабильный релиз DataStore
+workManager = "2.12.0" # Стабильный релиз WorkManager
+securityCrypto = "1.1.0-alpha06" # Последний релиз Jetpack Security Crypto
+room = "2.8.5" # Стабильный релиз Room
+splashScreen = "1.2.0" # Стабильный релиз Core Splashscreen
+
+# Сеть и Сериализация (Модуль В)
+retrofit = "3.0.0" # Актуальный релиз Retrofit 3 (бинарно совместим с 2.x)
+okhttp = "5.5.1" # Актуальный релиз OkHttp 5 (включая mockwebserver)
+kotlinxSerialization = "1.9.0" # Релиз под ветку Kotlin 2.2.x
+
+# DI (Внедрение зависимостей для SOLID/DIP - Модуль А)
+koin = "4.2.2" # Актуальный стабильный релиз Koin 4
+
+# Изображения, PDF, Графики, Разрешения (Модули Б, Г, Д)
+coil = "3.6.3" # Включает фикс сборки под AGP 9.x и R8
+accompanist = "0.37.3" # Финальный стабильный релиз Accompanist
+vico = "3.3.0" # Актуальный релиз Vico для графиков
+bouquetPdf = "1.1.2" # Последний доступный релиз на JitPack
+
+# Аналитика (Модуль Ж - Яндекс Метрика)
+appmetrica = "8.6.0" # Актуальный релиз AppMetrica SDK (с фиксами под RuStore)
+
+# Асинхронность и Тестирование (Модуль Е)
+coroutines = "1.10.2" # Актуальный стабильный релиз Coroutines
+mockk = "1.13.17"
+truth = "1.4.4"
+
+[libraries]
+# --- ВАШИ БАЗОВЫЕ БИБЛИОТЕКИ ---
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+
+# --- ДОПОЛНИТЕЛЬНЫЕ COMPOSE И UI (Модули А, Б) ---
+androidx-compose-foundation = { group = "androidx.compose.foundation", name = "foundation" }
+androidx-compose-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
+androidx-compose-ui-text-google-fonts = { group = "androidx.compose.ui", name = "ui-text-google-fonts" }
+androidx-lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycleRuntimeKtx" }
+androidx-lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycleRuntimeKtx" }
+androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationCompose" }
+androidx-core-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "splashScreen" }
+
+# --- КОРУТИНЫ И СЕРИАЛИЗАЦИЯ ---
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+
+# --- DI: KOIN (Спринты 3-5) ---
+koin-core = { group = "io.insert-koin", name = "koin-core", version.ref = "koin" }
+koin-android = { group = "io.insert-koin", name = "koin-android", version.ref = "koin" }
+koin-androidx-compose = { group = "io.insert-koin", name = "koin-androidx-compose", version.ref = "koin" }
+
+# --- СЕТЕВОЙ СЛОЙ (Модуль В - Спринт 2) ---
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-converter-kotlinx-serialization = { group = "com.squareup.retrofit2", name = "converter-kotlinx-serialization", version.ref = "retrofit" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+okhttp-logging-interceptor = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
+
+# --- ХРАНЕНИЕ ДАННЫХ И КЭШИРОВАНИЕ (Модуль Г) ---
+androidx-datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+androidx-security-crypto = { group = "androidx.security", name = "security-crypto", version.ref = "securityCrypto" }
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+
+# --- МЕДИА, PDF, ГРАФИКИ (Модули Б, Г) ---
+coil-compose = { group = "io.coil-kt.coil3", name = "coil-compose", version.ref = "coil" }
+coil-network-okhttp = { group = "io.coil-kt.coil3", name = "coil-network-okhttp", version.ref = "coil" }
+bouquet-pdf = { group = "io.github.grizzi91", name = "bouquet", version.ref = "bouquetPdf" }
+# В Vico 3.x основной артефакт для Compose называется "compose" (вместо старого compose-m3)
+vico-compose = { group = "com.patrykandpatrick.vico", name = "compose", version.ref = "vico" }
+
+# --- АППАРАТНЫЕ ФУНКЦИИ И УВЕДОМЛЕНИЯ (Модуль Д) ---
+androidx-work-runtime-ktx = { group = "androidx.work", name = "work-runtime-ktx", version.ref = "workManager" }
+accompanist-permissions = { group = "com.google.accompanist", name = "accompanist-permissions", version.ref = "accompanist" }
+
+# --- АНАЛИТИКА (Модуль Ж — Яндекс Метрика) ---
+appmetrica-analytics = { group = "io.appmetrica.analytics", name = "analytics", version.ref = "appmetrica" }
+
+# --- ТЕСТИРОВАНИЕ (Модуль Е — вариатив) ---
+okhttp-mockwebserver = { group = "com.squareup.okhttp3", name = "mockwebserver", version.ref = "okhttp" }
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutines" }
+mockk = { group = "io.mockk", name = "mockk", version.ref = "mockk" }
+truth = { group = "com.google.truth", name = "truth", version.ref = "truth" }
+
+[plugins]
+# --- ВАШИ БАЗОВЫЕ ПЛАГИНЫ ---
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+
+# --- ДОБАВЛЕННЫЕ ПЛАГИНЫ ---
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
